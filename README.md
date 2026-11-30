@@ -1,4 +1,4 @@
-# NLP_advanced
+# advanced_NLP
 
 1. 신경망 복습
 2. 자연어와 단어의 분산 표현
